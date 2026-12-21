@@ -14,6 +14,8 @@ const discovery = new SonosSystem(settings);
 const api = new SonosHttpAPI(discovery, settings);
 
 var requestHandler = function (req, res) {
+  logger.info(req.socket.remoteAddress, req.method, req.url);
+
   req.addListener('end', function () {
     serve(req, res, function (err) {
 
