@@ -4,8 +4,8 @@ FROM mbentley/alpine:latest
 
 ENV NODE_ENV=production
 
-# install node and create a non-root user for the app
-RUN apk add --no-cache nodejs &&\
+# install node and tini (init to forward signals and reap zombies) and create a non-root user for the app
+RUN apk add --no-cache nodejs tini &&\
   addgroup -g 527 sonos &&\
   adduser -D -H -u 527 -G sonos -h /app -s /sbin/nologin sonos
 
@@ -27,4 +27,5 @@ RUN mkdir -p /app/cache /app/presets /app/static/tts &&\
 
 USER sonos
 
+ENTRYPOINT ["/sbin/tini","--"]
 CMD ["node","server.js"]
