@@ -15,7 +15,7 @@
     "anesidora": "^1.2.0",
     "aws-sdk": "^2.1299.0",
     "basic-auth": "~1.1.0",
-    "fuse.js": "^6.4.1",
+    "fuse.js": "^7.0.0",
     "html-entities": "^1.2.1",
     "json5": "^0.5.1",
     "mime": "^1.4.1",
