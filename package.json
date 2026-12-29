@@ -14,7 +14,7 @@
   "dependencies": {
     "anesidora": "^1.2.0",
     "aws-sdk": "^2.1299.0",
-    "basic-auth": "~1.1.0",
+    "basic-auth": "~3.1.0",
     "fuse.js": "^6.4.1",
     "html-entities": "^1.2.1",
     "json5": "^0.5.1",
